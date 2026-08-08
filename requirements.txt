@@ -1,0 +1,32 @@
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Data handling
+numpy>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+albumentations>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+tqdm>=4.65.0
+
+# NLP / evaluation metrics
+nltk>=3.8.0
+rouge>=1.0.1
+
+# YOLO backbone
+ultralytics>=8.0.0
+
+# Model profiling (used for FLOPs/parameter counting)
+thop>=0.1.0
+
+# Jupyter environment
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=7.0.0
