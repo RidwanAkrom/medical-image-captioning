@@ -8,7 +8,6 @@ any notebook or script.  No absolute paths are hard-coded here; all paths are
 expressed relative to the repository root or as configurable variables.
 
 IMPORTANT:
-    Do NOT put API keys, passwords, or dataset files here.
     The IARC dataset must be obtained separately (see data/README.md).
 """
 

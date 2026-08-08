@@ -21,8 +21,6 @@ The IARC Cervical Cancer Image Bank dataset used in this project is **not includ
 
 The IARC dataset contains clinical medical images collected under controlled research conditions. Redistribution is not permitted without explicit authorization from IARC. The images also carry implicit privacy considerations, as they originate from clinical screening programs.
 
-Do **not** upload the dataset or its metadata to any public repository.
-
 ---
 
 ## Dataset Statistics (informational only)
@@ -65,5 +63,3 @@ The `processed/` directory is created automatically when you run the augmentatio
 3. Update the path variables in `configs/config.py` if your local paths differ.
 
 ---
-
-> **Privacy Notice**: Do not include any patient-identifiable information in this repository. The `.gitignore` file excludes all `.xlsx` files and `data/raw/` and `data/processed/` directories.
